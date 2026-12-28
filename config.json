@@ -1,0 +1,37 @@
+{
+  "nombre": "ERNESTO RAYAS",
+  "iniciales": "ER",
+  "usuario_github": "ErnestoRayas",
+  "subtitulo": "Desarrollador web · JavaScript · React · Node.js",
+  "foto": "foto.jpg",
+  "pixeles_foto": 52,
+  "recorte_foto": { "x": 150, "y": 330, "lado": 1200 },
+
+  "sobre_mi": [
+    "Hola, soy Ernesto Rayas",
+    "Desarrollo aplicaciones web con JavaScript, React y Node.js",
+    "Del frontend con React + Vite a la API con Express",
+    "Datos con SQLite, versiones con Git",
+    "Un poco de codigo, un poco de arcade"
+  ],
+
+  "tecnologias": [
+    "JavaScript", "HTML", "CSS", "React", "Vite",
+    "Node.js", "Express", "SQLite", "Git"
+  ],
+
+  "proyecto_destacado": {
+    "nombre": "Papelería Karen",
+    "repo": "Proyecto_Papeleria",
+    "descripcion": "Aplicación web para una papelería: catálogo, carrito, favoritos, pedidos e inventario. Proyecto universitario en equipo.",
+    "stack": ["React", "Vite", "Express", "SQLite"],
+    "url": "https://github.com/ErnestoRayas/Proyecto_Papeleria"
+  },
+
+  "spotify": {
+    "url": "https://open.spotify.com/track/6272S5nkbOvQDazRYq6muV",
+    "alt": "caperuza de Fuerza Regida · Abrir en Spotify"
+  },
+
+  "despedida": "GRACIAS POR VISITAR"
+}
